@@ -1,5 +1,10 @@
 ---
 layout: default
-title: "Posts about PIL"
-abstract: "I was thinking for a long time how I could share some thoughts and reflections born while I study or research, I have finally come to the conclusion that posting on different platforms involves a waste of too valuable time; in itself, belonging to these platforms already entails this tendency to infoxification that I do not particularly like, so I have decided to work locally -or rather- simply for myself. The scientific publications can be found in <a href='https://orcid.org/0009-0007-3934-8994' target='_blank' rel='noopener noreferrer'>ORCID</a>, <a href='https://dialnet.unirioja.es/servlet/autor?codigo=7231187' target='_blank' rel='noopener noreferrer'>Dialnet</a> or <a href='https://linkedin.com/in/manueljbren' target='_blank' rel='noopener noreferrer'>LinkedIn</a>, but surely I'll have more presence in <a href='https://manueljbren.bsky.social' target='_blank' rel='noopener noreferrer'>Bluesky</a> or <a href='https://sciences.social/@manueljbren' target='_blank' rel='noopener noreferrer'>Mastodon</a>."
+title: Research
 ---
+
+My research focuses on private international law, particularly the legal questions that arise when an inheritance spans more than one country.
+
+You can find my academic publications on [ORCID](https://orcid.org/0009-0007-3934-8994) and [Dialnet](https://dialnet.unirioja.es/servlet/autor?codigo=7231187).
+
+<a class="cta" href="/assets/pdf/CV_ACADEMICO.pdf">Curriculum vitae (PDF) <span aria-hidden="true">→</span></a>

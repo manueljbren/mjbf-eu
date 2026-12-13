@@ -1,0 +1,142 @@
+@font-face {
+  font-family: 'CMU Serif';
+  font-style: normal;
+  font-display: swap;
+  src: url('../fonts/cmuserif_roman_macroman/cmunrm-webfont.woff') format('woff');
+}
+@font-face {
+  font-family: 'CMU Serif';
+  font-style: italic;
+  font-display: swap;
+  src: url('../fonts/cmuserif_oblique_macroman/cmunti-webfont.woff') format('woff');
+}
+:root {
+  color-scheme: light dark;
+  --paper: #fffaf3;
+  --muted: #443648;
+  --underline: #b67e83;
+  --ink: #271d32;
+  --accent: #892f4d;
+  --line: #48233e30;
+  --serif: 'CMU Serif', Georgia, 'Times New Roman', serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #161220;
+    --ink: #fff4e6;
+    --accent: #ffb89f;
+    --muted: #e4d8de;
+    --underline: #b47d80;
+    --line: #ffe3cd38;
+  }
+}
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  width: min(1080px, 88%);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.75 Arial, sans-serif;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url('../images/sevilla-plumilla.webp') 40% center / cover no-repeat;
+  opacity: .14;
+  mask-image: radial-gradient(ellipse at center, transparent 26%, black 82%);
+}
+body:has(.hero)::before {
+  opacity: .28;
+  mask-image: radial-gradient(ellipse 40% 60% at center, transparent 36%, black 85%),
+              linear-gradient(black 80%, #0005 94%);
+  mask-composite: intersect;
+}
+@media (prefers-color-scheme: dark) {
+  body::before { filter: invert(1) }
+}
+@media (max-aspect-ratio: 1/1) {
+  body::before { background-position: 30% center }
+  body:has(.hero)::before {
+    mask-image: linear-gradient(black 12%, #0002 35% 68%, #0008 84%, #0003);
+    mask-composite: add;
+  }
+}
+header, footer, nav, footer div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(16px, 3vw, 42px);
+}
+header, footer { padding: 26px 0; letter-spacing: .025em; font-size: 14px }
+header { justify-content: center; border-bottom: 1px solid var(--line) }
+footer { margin-top: auto; border-top: 1px solid var(--line) }
+small { color: var(--muted); font-size: 13px }
+a { color: var(--accent); text-underline-offset: .23em; text-decoration-color: var(--underline); text-decoration-thickness: 1px }
+header a, footer a, .back, .directory a { color: inherit; text-decoration: none }
+a:hover, [aria-current] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent) }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px }
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto }
+  ::view-transition-group(root) { animation-duration: .2s }
+  .cta span, .directory a::after { transition: transform .2s ease-out }
+  .cta:is(:hover, :focus-visible) span,
+  .directory a:is(:hover, :focus-visible)::after { transform: translateX(3px) }
+  a { transition: color .2s, text-decoration-color .2s, border-color .2s }
+}
+em, .place { color: var(--accent) }
+.hero {
+  margin: auto;
+  padding: clamp(40px, 6vw, 80px) 0;
+  text-align: center;
+}
+.place, .back {
+  font: 500 11px/1.5 Arial, sans-serif;
+  letter-spacing: .19em;
+  text-transform: uppercase;
+}
+.place { margin: 0 0 16px }
+h1, h2, .Section { font: 400 clamp(44px, 6vw, 78px)/1 var(--serif); letter-spacing: -.05em; margin: .4em 0 .6em }
+.hero h1 { font-size: clamp(34px, 9.5vw, 72px); line-height: .99; margin: 0 0 .32em }
+.intro p:not(.place) { max-width: 54ch; margin: .8em auto; text-wrap: balance }
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  padding: 4px 0;
+  margin-top: 12px;
+  border-bottom: 1px solid var(--underline);
+  font-size: 15px;
+  letter-spacing: .025em;
+  text-decoration: none;
+}
+.cta span { font-size: 20px }
+.cta:hover { border-color: currentColor; text-decoration: none }
+.article { width: min(100%, 690px); margin: clamp(40px, 6vw, 84px) auto; overflow-wrap: anywhere }
+.article p { text-wrap: pretty }
+.article h1 { text-wrap: balance }
+.lead { font: clamp(21px, 2vw, 25px)/1.5 var(--serif); color: var(--accent) }
+h3, th { font-size: 1em; font-weight: 600 }
+li::marker { color: var(--accent) }
+.directory { margin-top: 2em }
+h2, .Section { font-size: 34px; margin-top: 1.6em; letter-spacing: -.03em }
+.directory a { display: flex; justify-content: space-between; border-top: 1px solid var(--line); padding: 14px 0; font: 28px var(--serif) }
+.directory a::after { content: '→'; color: var(--accent) }
+[class^="sport-row"] { display: flex; align-items: center; gap: 24px; margin: 24px 0 }
+.sport-avatar { width: 22%; border-radius: 2px }
+.rm-table { display: block; overflow: auto; border-collapse: collapse; text-align: left; overflow-wrap: normal }
+td, th { padding: 12px; border-bottom: 1px solid var(--line) }
+@media (max-width: 760px) {
+  body { font-size: 16px }
+  header, footer { font-size: 13px; padding: 18px 0 }
+  nav { gap: 7vw; letter-spacing: normal }
+  .hero h1 { margin-bottom: 24px }
+  footer { flex-direction: column-reverse; gap: 10px }
+  [class^="sport-row"] { flex-wrap: wrap; gap: 12px }
+  .sport-avatar { width: 46% }
+  [class^="sport-row"] p { order: 1; margin: 0 }
+}

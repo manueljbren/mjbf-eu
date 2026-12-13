@@ -1,47 +1,41 @@
 <!doctype html>
-<html>
-  <head>
-    <link rel="stylesheet" href="https://manueljbren.github.io/mjbf-eu/assets/css/style.css">
-    <meta charset="utf-8">
-    <title>{{ page.title }}</title>
-    <script id="MathJax-script" async
-          src="https://cdn.jsdelivr.net/npm/mathjax@3.0.1/es5/tex-mml-chtml.js">
-    </script>
-  </head>
-  <body>
-    <div class="Margins">
-      <!-- Avatar: solo en la página de inicio (local o en GitHub) -->
-      {% if page.url == "/" or page.url == site.baseurl %}
-      <div class="avatar-container">
-        <img src="https://manueljbren.github.io/mjbf-eu/assets/images/avatar.png" alt="Manuel J. Brenes" class="avatar">
-      </div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · {{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+      <a href="/more/posts/"{% if page.url == '/more/posts/' %} aria-current="page"{% endif %}>Research</a>
+      <a href="/more/"{% unless page.url == '/' or page.url == '/more/posts/' %} aria-current="location"{% endunless %}>Personal</a>
+    </nav>
+  </header>
+  {% if page.url == '/' %}
+    <main class="hero">{{ content }}</main>
+  {% else %}
+    <main class="article">
+      {% if page.url == '/sports/rm/' %}
+        <a class="back" href="/sports/">← Sports</a>
+      {% elsif page.url != '/more/' and page.url != '/more/posts/' %}
+        <a class="back" href="/more/">← Personal</a>
       {% endif %}
-
-      <p class="LatexTitle">{{ page.title }}</p>
-
-      <!-- Enlace "Back to Home" (solo en páginas que no son la home) -->
-      <p class="back-link">
-        <a href="https://manueljbren.github.io/mjbf-eu/">← Back to Home</a>
-      </p>
-
-      {% if page.author %} <p class="LatexName">{{ page.author }}</p> {% endif %}
-
-      {% if page.abstract %}<div class="AbstractMargins">
-        <p class="LatexAbstract">Abstract</p>
-        <p class="LatexAbstractText">{{ page.abstract }}</p>
-      </div>{% endif %}
-
+      <h1>{{ page.title }}</h1>
+      {% if page.abstract %}<p class="lead">{{ page.abstract }}</p>{% endif %}
       {{ content }}
+    </main>
+  {% endif %}
+  <footer>
+    <small>© {{ site.time | date: '%Y' }} {{ site.author }}</small>
+    <div>
+      <a href="https://bsky.app/profile/mjbf.eu">Bluesky</a>
+      <a href="{{ site.social.mastodon }}">Mastodon</a>
+      <a href="mailto:{{ site.email }}">Email</a>
     </div>
-
-    <footer class="footerSize">
-      <div class="footer-links">
-        <a href="https://instagram.com/manueljbren">Instagram</a>
-        <a href="https://bsky.app/profile/manueljbren.bsky.social">Bluesky</a>
-        <a href="https://sciences.social/@manueljbren">Mastodon</a>
-        <a href="mailto:iuris@mjbf.eu">Email</a>
-      </div>
-      <p>&copy; {{ site.time | date: "%Y" }} {{ site.author }}.</p>
-    </footer>
-  </body>
+  </footer>
+</body>
 </html>
