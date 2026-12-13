@@ -9,3 +9,6 @@ social:
   bluesky: "https://bsky.app/profile/manueljbren.bsky.social"
   mastodon: "https://sciences.social/@manueljbren"
 permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-redirect-from
