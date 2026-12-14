@@ -140,3 +140,37 @@ td, th { padding: 12px; border-bottom: 1px solid var(--line) }
   .sport-avatar { width: 46% }
   [class^="sport-row"] p { order: 1; margin: 0 }
 }
+
+header { position: relative }
+.languages { position: absolute; right: 0; gap: 6px; font-size: 12px; letter-spacing: .08em }
+.languages a { padding: 8px 3px }
+.languages [aria-current] { color: var(--accent) }
+.contact { margin: 28px auto 0; width: min(100%, 440px); font-size: 15px }
+.contact summary { display: inline-flex; align-items: center; gap: 12px; cursor: pointer; font: 23px var(--serif) }
+.contact summary::-webkit-details-marker { display: none }
+.contact summary::after { content: '+'; color: var(--accent) }
+.contact[open] summary::after { content: '−' }
+.contact form { margin: 16px 0 6px; text-align: left }
+.contact textarea {
+  display: block;
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  margin: 6px 0;
+  border: 1px solid var(--underline);
+  border-radius: 4px;
+  font: 16px/1.5 Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+.contact small { display: block; line-height: 1.5 }
+.contact button { display: block; margin: 10px auto 0; cursor: pointer; color: var(--accent); background: none; font: inherit; border: 0; padding: 8px }
+.contact a { font-size: 13px }
+@media (max-width: 580px) {
+  header { justify-content: space-between; gap: 8px }
+  header nav { gap: 4vw }
+  .languages { position: static; gap: 2px }
+}
+@media (max-width: 355px) {
+  header { flex-direction: column; padding: 12px 0 4px; gap: 0 }
+}

@@ -1,28 +1,46 @@
+{% assign lang = page.lang | default: 'en' %}
+{% assign path = page.url %}
+{% assign prefix = "" %}
+{% if lang == "es" %}
+  {% assign prefix = "/es" %}
+  {% assign path = page.url | remove_first: prefix %}
+{% endif %}
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="color-scheme" content="light dark">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }} · {{ site.title }}</title>
+  <link rel="alternate" hreflang="en" href="{{ path | absolute_url }}">
+  <link rel="alternate" hreflang="es" href="{{ path | prepend: '/es' | absolute_url }}">
+  <script src="/assets/js/language.js"></script>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
 <body>
   <header>
-    <nav aria-label="Main">
-      <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
-      <a href="/more/posts/"{% if page.url == '/more/posts/' %} aria-current="page"{% endif %}>Research</a>
-      <a href="/more/"{% unless page.url == '/' or page.url == '/more/posts/' %} aria-current="location"{% endunless %}>Personal</a>
+    <nav aria-label="{% if lang == 'es' %}Principal{% else %}Main{% endif %}">
+      <a href="{{ prefix }}/"{% if path == "/" %} aria-current="page"{% endif %}>{% if lang == 'es' %}Inicio{% else %}Home{% endif %}</a>
+      <a href="{{ prefix }}/more/posts/"{% if path == '/more/posts/' %} aria-current="page"{% endif %}>{% if lang == 'es' %}Investigación{% else %}Research{% endif %}</a>
+      <a href="{{ prefix }}/more/"{% unless path == '/' or path == '/more/posts/' %} aria-current="location"{% endunless %}>Personal</a>
+    </nav>
+    <nav class="languages" aria-label="{% if lang == 'es' %}Idioma{% else %}Language{% endif %}">
+      <a href="/es{{ path }}?lang=es" lang="es" hreflang="es" aria-label="Español"{% if lang == 'es' %} aria-current="true"{% endif %}>ES</a>
+      <span aria-hidden="true">·</span>
+      <a href="{{ path }}?lang=en" lang="en" hreflang="en" aria-label="English"{% if lang == 'en' %} aria-current="true"{% endif %}>EN</a>
     </nav>
   </header>
-  {% if page.url == '/' %}
-    <main class="hero">{{ content }}</main>
+  {% if path == '/' %}
+    <main class="hero">
+      {{ content }}
+      {% include contact.html %}
+    </main>
   {% else %}
     <main class="article">
-      {% if page.url == '/sports/rm/' %}
-        <a class="back" href="/sports/">← Sports</a>
-      {% elsif page.url != '/more/' and page.url != '/more/posts/' %}
-        <a class="back" href="/more/">← Personal</a>
+      {% if path == '/sports/rm/' %}
+        <a class="back" href="{{ prefix }}/sports/">← {% if lang == 'es' %}Deportes{% else %}Sports{% endif %}</a>
+      {% elsif path != '/more/' and path != '/more/posts/' %}
+        <a class="back" href="{{ prefix }}/more/">← Personal</a>
       {% endif %}
       <h1>{{ page.title }}</h1>
       {% if page.abstract %}<p class="lead">{{ page.abstract }}</p>{% endif %}

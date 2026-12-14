@@ -1,0 +1,11 @@
+<details class="contact">
+  <summary>{% if lang == 'es' %}Pregúntame lo que quieras{% else %}Ask me anything{% endif %}</summary>
+  <form hidden>
+    <label for="question">{% if lang == 'es' %}¿Qué te gustaría saber?{% else %}What’s on your mind?{% endif %}</label>
+    <textarea id="question" rows="3" maxlength="600" required aria-describedby="hint"></textarea>
+    <small id="hint">{% if lang == 'es' %}Se abrirá tu aplicación de correo para que revises y envíes el mensaje. Evita incluir datos confidenciales.{% else %}Review and send your message in your email app. Please leave out confidential details.{% endif %}</small>
+    <button type="submit">{% if lang == 'es' %}Abrir correo{% else %}Open email app{% endif %} →</button>
+  </form>
+  <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+</details>
+<script src="/assets/js/contact.js" defer></script>
