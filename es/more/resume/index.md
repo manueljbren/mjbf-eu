@@ -1,7 +1,3 @@
 ---
-layout: default
-lang: es
-title: Currículum
+redirect_to: /es/more/posts/
 ---
-
-Puedes consultar mi currículum en línea o [descargarlo en PDF](/assets/pdf/CV_ACADEMICO.pdf).
