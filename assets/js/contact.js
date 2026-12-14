@@ -7,11 +7,11 @@ form.addEventListener('submit', event => {
   event.preventDefault();
   const message = question.value.trim();
   if (!message) {
-    question.setCustomValidity(es ? 'Escribe tu pregunta.' : 'Please enter a question.');
+    question.setCustomValidity(es ? 'Escriba su mensaje.' : 'Please enter a message.');
     question.reportValidity();
     return;
   }
   const email = document.querySelector('.contact a').href;
-  const subject = es ? 'Pregunta desde mjbf.eu' : 'Question from mjbf.eu';
+  const subject = es ? 'Consulta desde mjbf.eu' : 'Enquiry from mjbf.eu';
   location.href = email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
 });
