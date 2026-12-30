@@ -7,11 +7,12 @@ redirect_from:
   - /es/more/music/
   - /es/more/writings/
 ---
-<a class="personal-link" href="/es/sports/">
-  <strong>Deportes</strong>
-  <span>Trayectoria, fotografías y marcas personales en baloncesto, CrossFit y halterofilia.</span>
-</a>
-<a class="personal-link" href="/es/photos/">
-  <strong>Álbumes de iCloud</strong>
-  <span>El acceso a las colecciones privadas requiere autorización previa.</span>
-</a>
+
+<div class="directory">
+  <a href="/es/sports/">Deportes</a>
+  <a href="/es/photos/">Fotografía</a>
+</div>
+
+## Libros y música
+
+¿Quieres saber qué estoy leyendo o escuchando últimamente? [Pregúntame](mailto:{{ site.email }}) o sígueme en Instagram [@manueljbren]({{ site.social.instagram }}). Se me da bastante mejor subir historias que actualizar esta web.

@@ -6,11 +6,12 @@ redirect_from:
   - /more/music/
   - /more/writings/
 ---
-<a class="personal-link" href="/sports/">
-  <strong>Sports</strong>
-  <span>Highlights, photographs and personal records from basketball, CrossFit and weightlifting.</span>
-</a>
-<a class="personal-link" href="/photos/">
-  <strong>iCloud albums</strong>
-  <span>Access to private collections requires prior approval.</span>
-</a>
+
+<div class="directory">
+  <a href="/sports/">Sports</a>
+  <a href="/photos/">Photography</a>
+</div>
+
+## Books & music
+
+Curious what I’ve been reading or listening to lately? [Just ask me](mailto:{{ site.email }}) or follow me on Instagram [@manueljbren]({{ site.social.instagram }}). I’m much better at updating my Stories than I am at updating this website.

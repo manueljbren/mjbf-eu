@@ -6,6 +6,8 @@ url: "https://mjbf.eu"
 bar_number: "16119"
 email: "iuris@mjbf.eu"
 legal_email: "lex@mjbf.eu"
+social:
+  instagram: "https://instagram.com/manueljbren"
 permalink: /:year/:month/:day/:title/
 
 plugins:

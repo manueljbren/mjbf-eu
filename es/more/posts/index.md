@@ -6,10 +6,12 @@ description: "Manuel Jesús Brenes Flores. Docencia e investigación en Derecho 
 ---
 <p class="lead" lang="la"><em>Ex labore virtus.</em></p>
 
-A Manuel Jesús Brenes Flores le mueven la búsqueda de la excelencia académica y la confianza en el poder transformador de la investigación jurídica.
+Vocación por la excelencia académica y confianza en el potencial transformador de la investigación jurídica.
 
-Doctor en Derecho, abogado en ejercicio del Ilustre Colegio de Abogados de Sevilla y miembro de la Asociación Española de Abogados de Familia (AEAFA), cuenta con formación avanzada en Derecho internacional privado, Derecho de la Unión Europea y ciberseguridad. Actualmente dedica especial atención al Derecho de familia internacional y a las sucesiones transfronterizas.
+Abogado en ejercicio, doctor en Derecho y miembro de la Asociación Española de Abogados de Familia (AEAFA). Formación especializada en Derecho internacional privado, Derecho de la Unión Europea y ciberseguridad.
 
-Desde la docencia y la investigación da forma a un proyecto intelectualmente ambicioso.
+Especial interés por las relaciones familiares y sucesorias en el ámbito internacional.
+
+*Construyendo algo intelectualmente ambicioso.*
 
 {% include academic-links.html %}
