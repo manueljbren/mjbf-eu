@@ -2,14 +2,14 @@
 layout: default
 lang: es
 title: Investigación
-description: "Manuel Jesús Brenes Flores. Docencia e investigación en Derecho internacional privado, Derecho de la Unión Europea y Derecho comparado."
+description: "Manuel Jesús Brenes Flores. Docencia e investigación en Derecho internacional privado y Derecho de la Unión Europea. Formación especializada en ciberseguridad."
 ---
-<p class="lead">Cuando una persona cruza una frontera, ¿hasta dónde la acompañan sus derechos?</p>
+<p class="lead" lang="la"><em>Ex labore virtus.</em></p>
 
-Esa pregunta guía a Manuel Jesús Brenes Flores en su estudio del Derecho internacional privado y del Derecho de la Unión Europea. Una misma historia, leída a la luz de dos ordenamientos, puede tener desenlaces distintos. Esa diferencia es el punto de partida de su trabajo comparado.
+A Manuel Jesús Brenes Flores le mueven la búsqueda de la excelencia académica y la confianza en el poder transformador de la investigación jurídica.
 
-Hoy investiga, en particular, cómo el Derecho protege los vínculos familiares y ordena la transmisión de una herencia cuando la vida de una familia transcurre entre varios países.
+Doctor en Derecho, abogado en ejercicio del Ilustre Colegio de Abogados de Sevilla y miembro de la Asociación Española de Abogados de Familia (AEAFA), cuenta con formación avanzada en Derecho internacional privado, Derecho de la Unión Europea y ciberseguridad. Actualmente dedica especial atención al Derecho de familia internacional y a las sucesiones transfronterizas.
 
-En el aula y en la investigación valora especialmente ese instante en que la pregunta de otra persona le hace reconsiderar lo que parecía resuelto.
+Desde la docencia y la investigación da forma a un proyecto intelectualmente ambicioso.
 
 {% include academic-links.html %}

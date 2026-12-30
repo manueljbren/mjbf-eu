@@ -2,12 +2,17 @@
   <summary>{% if lang == 'es' %}Contacto profesional{% else %}Professional contact{% endif %}</summary>
   <p class="bar-details">{% if lang == 'es' %}Abogado colegiado n.º {{ site.bar_number }} del Ilustre Colegio de Abogados de Sevilla (ICAS){% else %}Member of the Seville Bar Association (ICAS), registration no. {{ site.bar_number }}{% endif %}</p>
   <form hidden>
+    <label for="enquiry">{% if lang == "es" %}Motivo de contacto{% else %}Enquiry type{% endif %}</label>
+    <select id="enquiry">
+      <option value="{{ site.legal_email }}">{% if lang == "es" %}Consulta jurídica{% else %}Legal enquiry{% endif %}</option>
+      <option value="{{ site.email }}">{% if lang == "es" %}Docencia e investigación{% else %}Teaching and research{% endif %}</option>
+    </select>
     <label for="question">{% if lang == 'es' %}Mensaje{% else %}Message{% endif %}</label>
     <textarea id="question" rows="3" maxlength="600" required aria-describedby="hint"></textarea>
     <small id="hint">{% if lang == 'es' %}El mensaje se revisa y se envía desde la aplicación de correo. Se recomienda omitir toda información confidencial.{% else %}The email application opens for review and sending. Messages should contain no confidential information.{% endif %}</small>
     <button type="submit">{% if lang == 'es' %}Abrir correo{% else %}Open email app{% endif %} →</button>
   </form>
-  <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  {% include contact-addresses.html %}
   <a class="vcard" href="/assets/Manuel-Brenes.vcf" download>{% if lang == "es" %}Guardar contacto{% else %}Save contact{% endif %} (vCard)</a>
 </details>
 <script src="/assets/js/contact.js" defer></script>

@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Research
-description: "Manuel Jesús Brenes Flores. Teaching and research in private international law, European Union law and comparative law."
+description: "Manuel Jesús Brenes Flores. Teaching and research in private international law and European Union law. Advanced training in cybersecurity."
 ---
-<p class="lead">When people cross a border, how far do their rights travel with them?</p>
+<p class="lead" lang="la"><em>Ex labore virtus.</em></p>
 
-This question guides Manuel Jesús Brenes Flores in his study of private international law and European Union law. The same story can end differently under two legal systems. His comparative work begins with that difference.
+Manuel Jesús Brenes Flores is driven by the pursuit of academic excellence and the transformative potential of legal research.
 
-His current research explores how the law protects family ties and governs inheritance when a family’s life unfolds across several countries.
+He holds a PhD in Law and is a practising member of the Seville Bar and a member of the Spanish Association of Family Lawyers (AEAFA). He has advanced training in private international law, European Union law and cybersecurity. His current research focuses on international family law and cross-border succession.
 
-In the classroom and in his research, he welcomes the moment when someone else’s question makes him reconsider what once seemed settled.
+Through teaching and research, he is building something intellectually ambitious.
 
 {% include academic-links.html %}

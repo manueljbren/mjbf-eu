@@ -11,7 +11,8 @@ form.addEventListener('submit', event => {
     question.reportValidity();
     return;
   }
-  const email = document.querySelector('.contact a[href^="mailto:"]').href;
-  const subject = es ? 'Consulta desde mjbf.eu' : 'Enquiry from mjbf.eu';
+  const enquiry = form.querySelector("#enquiry");
+  const email = "mailto:" + enquiry.value;
+  const subject = enquiry.selectedOptions[0].textContent + " · mjbf.eu";
   location.href = email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
 });

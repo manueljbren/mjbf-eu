@@ -5,6 +5,7 @@ baseurl: ""
 url: "https://mjbf.eu"
 bar_number: "16119"
 email: "iuris@mjbf.eu"
+legal_email: "lex@mjbf.eu"
 permalink: /:year/:month/:day/:title/
 
 plugins:
