@@ -2,15 +2,12 @@
 layout: default
 lang: es
 title: Investigación
+description: "Manuel Jesús Brenes Flores. Docencia e investigación en Derecho internacional privado, Derecho de la Unión Europea y Derecho comparado."
 ---
-Manuel Jesús Brenes Flores centra su investigación en las sucesiones internacionales y el Derecho de familia internacional, dos ámbitos estrechamente vinculados del Derecho internacional privado.
+Manuel Jesús Brenes Flores, abogado y doctor en Derecho, imparte **Derecho internacional privado** en el grado en Derecho y en el doble grado en Derecho y Ciencias Políticas de la Universidad Pablo de Olavide.
 
-En materia de **herencias internacionales**, estudia qué autoridades son competentes y qué ley rige la sucesión cuando el causante residía en un país y dejó bienes en otro. En este ámbito se inscribe su investigación doctoral sobre los pactos sucesorios en el Derecho comparado europeo.
+Su investigación combina el análisis del **Derecho de la Unión Europea** con el método comparado. Actualmente dedica especial atención al Derecho de familia internacional y a las sucesiones transfronterizas. Sus intereses abarcan también la cooperación judicial internacional y la gobernanza económica europea.
 
-En el ámbito del **Derecho de familia internacional**, analiza los efectos patrimoniales del matrimonio cuando los cónyuges tienen distinta nacionalidad o trasladan su residencia habitual a otro Estado.
+Ha realizado estancias de investigación en el Instituto Suizo de Derecho Comparado (Lausana) y en la Universidad de Foggia, y ha cursado estudios dirigidos en la Academia de Derecho Internacional de La Haya.
 
-Ambas líneas de investigación confluyen al fallecer uno de los cónyuges. Para determinar qué bienes integran la herencia, puede ser necesario liquidar primero el régimen económico matrimonial. La ley aplicable a esa liquidación puede ser distinta de la que rige la sucesión.
-
-Sus publicaciones figuran en [ORCID](https://orcid.org/0009-0007-3934-8994) y [Dialnet](https://dialnet.unirioja.es/servlet/autor?codigo=7231187).
-
-<a class="cta" href="/assets/pdf/CV_ACADEMICO.pdf">CV <span aria-hidden="true">→</span></a>
+{% include academic-links.html %}

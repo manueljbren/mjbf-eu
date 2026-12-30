@@ -1,15 +1,12 @@
 ---
 layout: default
 title: Research
+description: "Manuel Jesús Brenes Flores. Teaching and research in private international law, European Union law and comparative law."
 ---
-Manuel Jesús Brenes Flores conducts research in private international law, with a focus on cross-border succession and international family law.
+Manuel Jesús Brenes Flores is a practising lawyer and holds a PhD in Law. He teaches **private international law** on the Law and joint Law and Political Science degree programmes at Pablo de Olavide University in Seville.
 
-His work on **cross-border succession** examines which authorities have jurisdiction and which law governs an estate when the deceased lived in one country and owned property in another. His doctoral research in this field compared how European legal systems treat agreements as to succession.
+His research draws on **European Union law** and comparative legal analysis. His current priorities are international family law and cross-border succession. His wider interests include international judicial cooperation and European economic governance.
 
-In **international family law**, he studies the property consequences of marriage when spouses have different nationalities or move their habitual residence to another country.
+He has held visiting research positions at the Swiss Institute of Comparative Law in Lausanne and the University of Foggia. He also completed the Directed Studies programme at The Hague Academy of International Law.
 
-The two fields intersect when one spouse dies. Identifying which assets form part of the estate may first require the matrimonial property regime to be wound up. The law governing that process may differ from the law governing the succession.
-
-His publications are listed on [ORCID](https://orcid.org/0009-0007-3934-8994) and [Dialnet](https://dialnet.unirioja.es/servlet/autor?codigo=7231187).
-
-<a class="cta" href="/assets/pdf/CV_ACADEMICO.pdf">CV <span aria-hidden="true">→</span></a>
+{% include academic-links.html %}

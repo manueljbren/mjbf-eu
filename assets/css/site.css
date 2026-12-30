@@ -325,3 +325,19 @@ header { position: relative }
 }
 .registration { margin: 0 0 1.45em }
 .article strong { color: var(--accent); font-weight: 600 }
+
+.academic-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.6em;
+  font-size: 15px;
+}
+.academic-links .cta { margin: 0; gap: .45em }
+.academic-contact {
+  margin: 1.3em 0 0;
+  border-top: 1px solid var(--line);
+  padding-top: 1em;
+  font-size: 15px;
+  color: var(--muted);
+}
