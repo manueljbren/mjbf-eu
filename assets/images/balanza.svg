@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 54" fill="none" stroke="black" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M32 2v7m0 6v27m-9 5q9 0 9-7 0 7 9 7M19 51h26M29 12C21 9 15 18 5 13m30-1c8-3 14 6 24 1"/>
+  <circle cx="32" cy="12" r="3"/>
+  <path id="pan" d="M3 32l10-17 10 17H3q10 13 20 0"/>
+  <use href="#pan" x="38"/>
+</svg>

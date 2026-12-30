@@ -8,4 +8,4 @@ His analysis focuses on Regulation (EU) No 650/2012 and the legal systems of Spa
 
 His publications are listed on [ORCID](https://orcid.org/0009-0007-3934-8994) and [Dialnet](https://dialnet.unirioja.es/servlet/autor?codigo=7231187).
 
-<a class="cta" href="/assets/pdf/CV_ACADEMICO.pdf">Academic CV (PDF, pre-doctoral version) <span aria-hidden="true">→</span></a>
+<a class="cta" href="/assets/pdf/CV_ACADEMICO.pdf">CV <span aria-hidden="true">→</span></a>

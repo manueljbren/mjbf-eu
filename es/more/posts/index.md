@@ -9,4 +9,4 @@ Su análisis se centra en el Reglamento (UE) n.º 650/2012 y en los ordenamiento
 
 Sus publicaciones figuran en [ORCID](https://orcid.org/0009-0007-3934-8994) y [Dialnet](https://dialnet.unirioja.es/servlet/autor?codigo=7231187).
 
-<a class="cta" href="/assets/pdf/CV_ACADEMICO.pdf">Currículum académico (PDF, versión anterior al doctorado) <span aria-hidden="true">→</span></a>
+<a class="cta" href="/assets/pdf/CV_ACADEMICO.pdf">CV <span aria-hidden="true">→</span></a>
