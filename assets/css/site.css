@@ -288,7 +288,12 @@ header { position: relative }
   backface-visibility: hidden;
   transform: translateZ(1px);
 }
-.coin-disc img + img { transform: rotateY(180deg) translateZ(1px) }
+.coin-disc img + img {
+  transform: rotateY(180deg) translateZ(1px);
+  color-scheme: dark;
+  background: #1e1c1d;
+  outline-color: #b99158;
+}
 .coin.flipped .coin-disc { transform: rotateY(180deg) }
 .coin svg {
   position: absolute;
