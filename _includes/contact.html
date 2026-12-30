@@ -7,5 +7,6 @@
     <button type="submit">{% if lang == 'es' %}Abrir correo{% else %}Open email app{% endif %} →</button>
   </form>
   <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+  <a class="vcard" href="/assets/Manuel-Brenes.vcf" download>{% if lang == "es" %}Guardar contacto{% else %}Save contact{% endif %} (vCard)</a>
 </details>
 <script src="/assets/js/contact.js" defer></script>
