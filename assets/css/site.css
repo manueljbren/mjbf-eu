@@ -315,3 +315,13 @@ header { position: relative }
   .coin-disc { transition: transform .68s cubic-bezier(.45,.05,.22,1) }
 }
 .contact .vcard { display: block; width: fit-content; margin: 10px auto }
+
+.intro .degree { margin-bottom: .35em }
+.registration, .bar-details {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+.registration { margin: 0 0 1.45em }
+.article strong { color: var(--accent); font-weight: 600 }

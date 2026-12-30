@@ -1,5 +1,6 @@
 <details class="contact">
   <summary>{% if lang == 'es' %}Contacto profesional{% else %}Professional contact{% endif %}</summary>
+  <p class="bar-details">{% if lang == 'es' %}Abogado colegiado n.º {{ site.bar_number }} del Ilustre Colegio de Abogados de Sevilla (ICAS){% else %}Member of the Seville Bar Association (ICAS), registration no. {{ site.bar_number }}{% endif %}</p>
   <form hidden>
     <label for="question">{% if lang == 'es' %}Mensaje{% else %}Message{% endif %}</label>
     <textarea id="question" rows="3" maxlength="600" required aria-describedby="hint"></textarea>

@@ -3,6 +3,7 @@ author: "Manuel Jesús Brenes Flores"
 description: "Manuel Jesús Brenes Flores · Lawyer and PhD in Law"
 baseurl: ""
 url: "https://mjbf.eu"
+bar_number: "16119"
 email: "iuris@mjbf.eu"
 permalink: /:year/:month/:day/:title/
 
