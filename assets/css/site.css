@@ -22,15 +22,16 @@
   --line: #48233e30;
   --mono: 'Atkinson Hyperlegible Mono', monospace;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
+:root[data-theme="light"] { color-scheme: light }
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --drawing: invert(1);
     --paper: #161220;
     --ink: #fff4e6;
     --accent: #ffb89f;
     --muted: #e4d8de;
     --underline: #b47d80;
     --line: #ffe3cd38;
-  }
 }
 * { box-sizing: border-box }
 body {
@@ -45,6 +46,7 @@ body {
 }
 body::before {
   content: "";
+  filter: var(--drawing, none);
   position: fixed;
   inset: 0;
   z-index: -1;
@@ -59,7 +61,15 @@ body:has(.hero)::before {
   mask-composite: intersect;
 }
 @media (prefers-color-scheme: dark) {
-  body::before { filter: invert(1) }
+  :root:not([data-theme]) {
+    --paper: #161220;
+    --ink: #fff4e6;
+    --accent: #ffb89f;
+    --muted: #e4d8de;
+    --underline: #b47d80;
+    --line: #ffe3cd38;
+    --drawing: invert(1);
+  }
 }
 @media (max-aspect-ratio: 1/1) {
   body::before { background-position: 30% center }
@@ -173,6 +183,17 @@ td, th { padding: 12px; border-bottom: 1px solid var(--line) }
 
 header { position: relative }
 .languages { position: absolute; right: 0; gap: 6px; font-size: 12px; letter-spacing: .08em }
+#theme {
+  font: inherit;
+  color: var(--accent);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  margin-left: 10px;
+  padding: 6px 4px;
+  cursor: pointer;
+}
+#theme:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
 .languages a { padding: 8px 3px }
 .languages [aria-current] { color: var(--accent) }
 .contact { margin: 28px auto 0; width: min(100%, 440px); font-size: 15px }
@@ -206,14 +227,14 @@ header { position: relative }
 .contact small { display: block; line-height: 1.5 }
 .contact button { display: block; margin: 10px auto 0; cursor: pointer; color: var(--accent); background: none; font: inherit; border: 0; padding: 8px }
 .contact a { font-size: 13px }
-@media (max-width: 580px) {
+@media (max-width: 760px) {
   .degree { gap: .5em; letter-spacing: .04em; font-size: clamp(12px, 3.4vw, 16px) }
   .degree::before, .degree::after { width: 4vw }
   header { justify-content: space-between; gap: 8px }
   header nav { gap: 4vw }
   .languages { position: static; gap: 2px }
 }
-@media (max-width: 390px) {
+@media (max-width: 520px) {
   header { flex-direction: column; padding: 12px 0 4px; gap: 0 }
 }
 

@@ -16,6 +16,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="en" href="{{ path | absolute_url }}">
   <link rel="alternate" hreflang="es" href="{{ path | prepend: '/es' | absolute_url }}">
+  <script src="/assets/js/theme.js"></script>
   <script src="/assets/js/language.js"></script>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>
@@ -26,10 +27,15 @@
       <a href="{{ prefix }}/more/posts/"{% if path == '/more/posts/' %} aria-current="page"{% endif %}>{% if lang == 'es' %}Investigación{% else %}Research{% endif %}</a>
       <a href="{{ prefix }}/more/"{% unless path == '/' or path == '/more/posts/' %} aria-current="location"{% endunless %}>Personal</a>
     </nav>
-    <nav class="languages" aria-label="{% if lang == 'es' %}Idioma{% else %}Language{% endif %}">
+    <nav class="languages" aria-label="{% if lang == 'es' %}Idioma y tema{% else %}Language and theme{% endif %}">
       <a href="/es{{ path }}?lang=es" lang="es" hreflang="es" aria-label="Español"{% if lang == 'es' %} aria-current="true"{% endif %}>ES</a>
       <span aria-hidden="true">·</span>
       <a href="{{ path }}?lang=en" lang="en" hreflang="en" aria-label="English"{% if lang == 'en' %} aria-current="true"{% endif %}>EN</a>
+      <select id="theme" hidden aria-label="{% if lang == 'es' %}Tema de color{% else %}Colour theme{% endif %}">
+        <option value="auto">{% if lang == 'es' %}Sistema{% else %}System{% endif %}</option>
+        <option value="light">{% if lang == 'es' %}Claro{% else %}Light{% endif %}</option>
+        <option value="dark">{% if lang == 'es' %}Oscuro{% else %}Dark{% endif %}</option>
+      </select>
     </nav>
   </header>
   {% if path == '/' %}
