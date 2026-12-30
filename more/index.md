@@ -6,12 +6,10 @@ redirect_from:
   - /more/music/
   - /more/writings/
 ---
+Access to personal material requires prior approval from Manuel Jesús Brenes Flores.
 
-<div class="directory">
-  <a href="/sports/">Sports</a>
-  <a href="/photos/">Photography</a>
-</div>
+Applicants may submit a request by email stating their name, the material they wish to consult and the reason for the request. If he approves the request, Manuel Jesús Brenes Flores will send the relevant links directly to the applicant.
 
-## Books & music
+<a class="cta" href="mailto:{{ site.email }}?subject=Request%20for%20access%20to%20personal%20material">Request access by email <span aria-hidden="true">→</span></a>
 
-Curious what I’ve been reading or listening to lately? [Just ask me](mailto:{{ site.email }}) or follow me on Instagram [@manueljbren]({{ site.social.instagram }}). I’m much better at updating my Stories than I am at updating this website.
+{{ site.email }}

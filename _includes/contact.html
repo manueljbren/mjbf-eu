@@ -1,9 +1,9 @@
 <details class="contact">
-  <summary>{% if lang == 'es' %}Contacto{% else %}Contact{% endif %}</summary>
+  <summary>{% if lang == 'es' %}Contacto profesional{% else %}Professional contact{% endif %}</summary>
   <form hidden>
     <label for="question">{% if lang == 'es' %}Mensaje{% else %}Message{% endif %}</label>
     <textarea id="question" rows="3" maxlength="600" required aria-describedby="hint"></textarea>
-    <small id="hint">{% if lang == 'es' %}Podrá revisar y enviar el mensaje desde su aplicación de correo. Evite incluir información confidencial.{% else %}Review and send your message in your email app. Please do not include confidential information.{% endif %}</small>
+    <small id="hint">{% if lang == 'es' %}El mensaje se revisa y se envía desde la aplicación de correo. Se recomienda omitir toda información confidencial.{% else %}The email application opens for review and sending. Messages should contain no confidential information.{% endif %}</small>
     <button type="submit">{% if lang == 'es' %}Abrir correo{% else %}Open email app{% endif %} →</button>
   </form>
   <a href="mailto:{{ site.email }}">{{ site.email }}</a>
