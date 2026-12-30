@@ -2,13 +2,9 @@
 layout: default
 title: Photography
 ---
-<p>
-I enjoy capturing moments and curating collections of things that inspire me or make me smile. You can email me to request access to my albums of
-<a href="mailto:{{ site.email }}?subject=Album%20access%20request%20%C2%B7%20Photography">📷 my own photography</a>,
-<a href="mailto:{{ site.email }}?subject=Album%20access%20request%20%C2%B7%20Quotes">💬 quotes</a>,
-<a href="mailto:{{ site.email }}?subject=Album%20access%20request%20%C2%B7%20Sports">⚽ sports</a>,
-<a href="mailto:{{ site.email }}?subject=Album%20access%20request%20%C2%B7%20Cute%20things">✨ cute things</a>, and
-<a href="mailto:{{ site.email }}?subject=Album%20access%20request%20%C2%B7%20Moments%20where%20I%20appear">🧑 moments where I appear</a>. And, of course, as Tekue said "I don't think they're a problem, but it all depends on who's looking at them" :-).
-</p>
-
-<p>{{ site.email }}</p>
+<div class="directory framed albums">
+  {% assign language = page.lang | default: 'en' %}
+  {% for album in site.data.albums %}
+    <a href="{{ album.url }}" target="_blank" rel="noopener noreferrer">{{ album[language] }}</a>
+  {% endfor %}
+</div>

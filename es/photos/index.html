@@ -3,11 +3,9 @@ layout: default
 lang: es
 title: Fotografía
 ---
-
-<p>Me gusta capturar momentos y coleccionar cosas que me inspiran o me sacan una sonrisa. Puedes pedirme acceso por correo a mis álbumes de <a href="mailto:{{ site.email }}?subject=Solicitud%20de%20acceso%20al%20%C3%A1lbum%20%C2%B7%20Fotograf%C3%ADa">📷 fotos que he hecho</a>,
-<a href="mailto:{{ site.email }}?subject=Solicitud%20de%20acceso%20al%20%C3%A1lbum%20%C2%B7%20Citas">💬 citas</a>,
-<a href="mailto:{{ site.email }}?subject=Solicitud%20de%20acceso%20al%20%C3%A1lbum%20%C2%B7%20Deporte">⚽ deporte</a>,
-<a href="mailto:{{ site.email }}?subject=Solicitud%20de%20acceso%20al%20%C3%A1lbum%20%C2%B7%20Cosas%20bonitas">✨ cosas bonitas</a> y
-<a href="mailto:{{ site.email }}?subject=Solicitud%20de%20acceso%20al%20%C3%A1lbum%20%C2%B7%20Momentos%20en%20los%20que%20salgo">🧑 momentos en los que salgo</a>. Y, como dijo Tekue, «no creo que sean un problema, pero todo depende de quién los mire» :-).</p>
-
-<p>{{ site.email }}</p>
+<div class="directory framed albums">
+  {% assign language = page.lang | default: 'en' %}
+  {% for album in site.data.albums %}
+    <a href="{{ album.url }}" target="_blank" rel="noopener noreferrer">{{ album[language] }}</a>
+  {% endfor %}
+</div>

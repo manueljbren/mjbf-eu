@@ -6,8 +6,8 @@ url: "https://mjbf.eu"
 bar_number: "16119"
 email: "iuris@mjbf.eu"
 legal_email: "lex@mjbf.eu"
-social:
-  instagram: "https://instagram.com/manueljbren"
+apple_music: "https://music.apple.com/profile/ilusiax"
+reading_list: "25bedb5b5e0b8054949ce73a0bbfad8e"
 permalink: /:year/:month/:day/:title/
 
 plugins:

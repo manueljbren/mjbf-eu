@@ -1,0 +1,8 @@
+{% assign base = '' %}
+{% if page.lang == 'es' %}{% assign base = '/es' %}{% endif %}
+<div class="directory framed">
+  <a href="{{ site.apple_music }}" target="_blank" rel="noopener noreferrer">Apple Music</a>
+  <a href="{{ base }}/more/readings/">{% if page.lang == 'es' %}Libros{% else %}Books{% endif %}</a>
+  <a href="{{ base }}/sports/">{% if page.lang == 'es' %}Deportes{% else %}Sports{% endif %}</a>
+  <a href="{{ base }}/photos/">{% if page.lang == 'es' %}Fotografía{% else %}Photography{% endif %}</a>
+</div>

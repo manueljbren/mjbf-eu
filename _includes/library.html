@@ -1,0 +1,5 @@
+{% assign library = 'Mi biblioteca' %}
+{% unless page.lang == 'es' %}{% assign library = 'My library' %}{% endunless %}
+<p>{% if page.lang == 'es' %}Una selección de mis lecturas, con valoraciones sobre 100.{% else %}A selection of books I’ve read, rated on a scale of 100.{% endif %}</p>
+<a class="cta" href="https://mjbf.notion.site/{{ site.reading_list }}" target="_blank" rel="noopener noreferrer">{% if page.lang == 'es' %}Abrir biblioteca en Notion{% else %}Open library in Notion{% endif %} <span aria-hidden="true">↗</span></a>
+<iframe class="library" title="{{ library }}" src="https://mjbf.notion.site/ebd/{{ site.reading_list }}" loading="lazy" referrerpolicy="no-referrer"></iframe>
