@@ -1,0 +1,14 @@
+---
+---
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15.5 -10 56 56">
+  <style>
+    @media (prefers-color-scheme: light) {
+      circle { stroke: #969696 }
+      path:first-child { fill: #1e1e1e }
+      path:nth-child(2) { fill: #969696 }
+      path:last-child { fill: #bdbdbd }
+    }
+  </style>
+  <circle cx="12.5" cy="18" r="27" fill="none" stroke="#ffd186" stroke-width=".7"/>
+  {% include emblem.svg %}
+</svg>

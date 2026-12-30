@@ -110,12 +110,7 @@ em, .place { color: var(--accent) }
   margin: 0 0 22px;
   text-align: left;
 }
-.place i {
-  width: 52px;
-  height: 45px;
-  background: currentColor;
-  mask: url('../images/balanza.svg') center / contain no-repeat;
-}
+.place i { width: 68px; height: 68px; background: url("../images/logo.svg") center / contain no-repeat }
 .place span:first-child { text-align: right }
 .degree {
   display: flex;
@@ -220,4 +215,31 @@ header { position: relative }
 }
 @media (max-width: 390px) {
   header { flex-direction: column; padding: 12px 0 4px; gap: 0 }
+}
+
+.personal-link {
+  display: block;
+  padding: 1.2em 0;
+  border-top: 1px solid var(--line);
+  text-decoration: none;
+}
+.personal-link strong { display: flex; justify-content: space-between; font-size: 1.35em; font-weight: 500 }
+.personal-link strong::after { content: "→" }
+.personal-link span { display: block; color: var(--muted); margin-top: .35em }
+.sports-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.sports-photos:has(a:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+@media (max-width: 580px) {
+  .sports-photos:has(a:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+.sports-photos img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: center 30%; border-radius: 3px }
+.article:has(.rm-table) h1 { font-size: clamp(26px, 7vw, 52px) }
+@media (max-width: 520px) {
+  .rm-table { font-size: 13px }
+  .rm-table td, .rm-table th { padding: 9px 4px }
+  .rm-table td:last-child { white-space: nowrap }
+  .article h2 { font-size: 25px; line-height: 1.25 }
 }

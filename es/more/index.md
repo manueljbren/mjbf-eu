@@ -7,10 +7,11 @@ redirect_from:
   - /es/more/music/
   - /es/more/writings/
 ---
-El acceso a los contenidos personales requiere autorización previa de Manuel Jesús Brenes Flores.
-
-La persona interesada puede solicitar acceso por correo electrónico indicando su nombre, el contenido que desea consultar y el motivo de la solicitud. Si la autoriza, Manuel Jesús Brenes Flores le remitirá directamente los enlaces correspondientes.
-
-<a class="cta" href="mailto:{{ site.email }}?subject=Solicitud%20de%20acceso%20personal">Solicitar acceso por correo <span aria-hidden="true">→</span></a>
-
-{{ site.email }}
+<a class="personal-link" href="/es/sports/">
+  <strong>Deportes</strong>
+  <span>Trayectoria, fotografías y marcas personales en baloncesto, CrossFit y halterofilia.</span>
+</a>
+<a class="personal-link" href="/es/photos/">
+  <strong>Álbumes de iCloud</strong>
+  <span>El acceso a las colecciones privadas requiere autorización previa.</span>
+</a>

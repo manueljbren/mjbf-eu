@@ -1,0 +1,6 @@
+---
+---
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7.5 -2 40 40">
+  <rect x="-7.5" y="-2" width="40" height="40" rx="6" fill="#1e1c1d"/>
+  {% include emblem.svg %}
+</svg>
